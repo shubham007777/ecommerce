@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEase - Online Store</title>
+    <style>
+        body { margin:0; font-family:Arial,sans-serif; background:#f2f4f7; }
+        header { background:#111827; color:white; text-align:center; padding:20px 10px; }
+        header h1 { margin:0; font-size:32px; }
+        .nav { background:#1f2937; text-align:center; padding:8px 0; }
+        .nav a { color:white; margin:0 15px; text-decoration:none; font-size:14px; }
+        .nav a:hover { text-decoration:underline; }
+
+        .container { width:90%; max-width:1000px; margin:20px auto; background:white; padding:15px;
+            border-radius:6px; box-shadow:0 2px 6px rgba(0,0,0,0.07); }
+
+        h2 { margin:0 0 12px; color:#111827; font-size:22px; }
+        p  { font-size:14px; line-height:1.5; }
+
+        .products { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+        .card { border:1px solid #e5e7eb; background:#f9fafb; padding:10px; border-radius:6px; }
+        .card img { width:100%; height:120px; object-fit:cover; border-radius:4px; }
+        .price { font-weight:bold; color:#d32f2f; margin:4px 0; }
+
+        .cart-section table { width:100%; border-collapse:collapse; }
+        table th, table td { border:1px solid #d1d5db; padding:7px; text-align:left; font-size:14px; }
+        table th { background:#e3f2fd; }
+
+        .checkout label { font-size:13px; display:block; margin-top:6px; }
+        .checkout input { width:100%; padding:6px; font-size:13px; border:1px solid #cbd5e1; border-radius:4px; }
+        .checkout button { margin-top:10px; background:#2563eb; color:white; padding:8px 15px; border:none; border-radius:4px; cursor:pointer; }
+        .checkout button:hover { background:#1d4ed8; }
+
+        footer { text-align:center; background:#111827; color:white; padding:10px 0; margin-top:20px; font-size:12px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ShopEase Store</h1>
+    <p>Your affordable Indian marketplace</p>
+</header>
+
+<div class="nav">
+    <a href="#products">Products</a>
+    <a href="#cart">Cart</a>
+    <a href="#checkout">Checkout</a>
+</div>
+
+<div class="container" id="products">
+    <h2>Featured Products</h2>
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg">
+            <h3>Cotton T-Shirt</h3>
+            <p class="price">₹499</p>
+            <p>Soft, breathable Indian cotton tee.</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/1051747/pexels-photo-1051747.jpeg">
+            <h3>Wireless Earbuds</h3>
+            <p class="price">₹1,299</p>
+            <p>Deep bass • Fast pairing • 12 hrs backup</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/374574/pexels-photo-374574.jpeg">
+            <h3>Handmade Wooden Bowl</h3>
+            <p class="price">₹799</p>
+            <p>Eco-friendly, handcrafted Indian craft piece.</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/7766364/pexels-photo-7766364.jpeg">
+            <h3>Men’s Hoodie</h3>
+            <p class="price">₹999</p>
+            <p>Winter-ready fleece fabric.</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg">
+            <h3>Smart Watch</h3>
+            <p class="price">₹1,999</p>
+            <p>Heart rate • Steps • Notifications</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg">
+            <h3>Handmade Necklace</h3>
+            <p class="price">₹599</p>
+            <p>Traditional Indian craft jewelry.</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+    <hr>
+</div>
+
+<div class="container" id="cart">
+    <h2>Your Cart</h2>
+    <div class="cart-section">
+        <table>
+            <tr><th>Product</th><th>Price (₹)</th><th>Qty</th></tr>
+            <tr><td>Example Product</td><td>₹499</td><td>1</td></tr>
+        </table>
+    </div>
+    <hr>
+</div>
+
+<div class="container" id="checkout">
+    <h2>Checkout</h2>
+    <p>Fill your details to place the order.</p>
+
+    <div class="checkout">
+        <label>Name</label>
+        <input type="text" placeholder="Your full name">
+
+        <label>Phone Number</label>
+        <input type="text" placeholder="+91-XXXXXXXXXX">
+
+        <label>Address</label>
+        <input type="text" placeholder="House No., Area, City">
+
+        <label>Payment Method</label>
+        <input type="text" placeholder="UPI / COD / Card">
+
+        <button>Place Order</button>
+    </div>
+</div>
+
+<footer>
+    ShopEase Store | India | support@shopease.in | +91-99999 12345
+</footer>
+
+</body>
+</html>
